@@ -1,0 +1,20 @@
+From: hr@codealpha.com
+To: candidate.select@gmail.com
+Subject: Internship Offer: Python Programming Intern at CodeAlpha
+
+Dear Candidate,
+
+Congratulations! Following your recent application and review process, we are thrilled to inform you that you have been selected for the Python 
+Programming Internship position at CodeAlpha. We believe your background will make you a valuable addition to our engineering team during this 
+cohort.
+
+Internship Details:
+- Role: Python Programming Intern
+- Type: Remote / Virtual Internship
+- Support Core: tech-support@codealpha.com
+
+To confirm your acceptance, reply directly to this email or reach out to our onboarding desk at onboarding@codealpha.com within 48 hours. 
+
+Welcome to the team!
+CodeAlpha Operations Team
+hr@codealpha.com | www.codealpha.com
